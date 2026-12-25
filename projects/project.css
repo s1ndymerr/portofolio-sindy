@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Michroma&family=Nunito:wght@400;500;700;800&family=VT323&display=swap');
+:root{--ink:#1b1248;--violet:#7655d9;--pink:#e95ac5;--mint:#9cf6dc;--paper:#f4f2ff;--line:#a99bea}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font:500 16px/1.65 Nunito,sans-serif;background:radial-gradient(#fff9 1px,transparent 1.5px) 0 0/22px 22px,linear-gradient(135deg,#c4c5f5,#e7d8fa 48%,#c8e8f5);min-height:100vh}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;padding:24px 0}.back{display:inline-flex;align-items:center;gap:9px;padding:9px 17px;border:1px solid #fff;border-radius:99px;background:#ffffffa8;box-shadow:0 0 0 2px var(--violet);font-weight:800}.index{font:12px Michroma,sans-serif;color:#5c4ba4;letter-spacing:.12em}.hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;padding:30px 0 64px}.eyebrow{font:12px Michroma,sans-serif;letter-spacing:.12em;color:#7655d9}.hero h1{font:900 clamp(2rem,5vw,4.4rem)/1.12 Unbounded,sans-serif;letter-spacing:-.06em;margin:14px 0 18px}.lead{font-size:1.08rem;max-width:48ch}.cover{position:relative;min-height:330px;border:3px solid #fff;border-radius:24px;background:linear-gradient(135deg,#6455e8,#e85bbf 55%,#a1f0dc);box-shadow:0 0 0 2px #9278e8,14px 16px 0 #7662bb55;overflow:hidden;display:grid;place-items:center}.cover img{width:100%;height:100%;min-height:330px;object-fit:cover;position:absolute;inset:0}.cover .fallback{font:700 clamp(1.5rem,4vw,3rem) Unbounded,sans-serif;color:#fff;text-align:center;padding:24px;text-shadow:0 3px 14px #24135f66}.stamp{position:absolute;right:18px;top:18px;padding:8px 13px;background:#fff;border-radius:99px;font:10px Michroma,sans-serif;z-index:1;box-shadow:0 3px 12px #24135f22}.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.meta span,.tag{border:1px solid #a99bea;background:#ffffffa8;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:800}.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;padding-bottom:70px}.panel{background:#ffffffb8;border:1px solid #fff;border-radius:20px;padding:24px;box-shadow:0 8px 28px #51418b18;backdrop-filter:blur(12px)}.panel h2,.section-title{font:700 17px Unbounded,sans-serif;margin:0 0 12px}.panel p{margin:0;color:#514873}.side{display:grid;gap:20px}.tools{display:flex;flex-wrap:wrap;gap:8px}.process{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 70px}.step{padding:20px;border-radius:17px;background:#ffffffa8;border:1px solid #fff;min-height:135px}.step b{font:12px Michroma,sans-serif;color:#7655d9;display:block;margin-bottom:12px}.step strong{font:700 14px Unbounded,sans-serif;display:block;margin-bottom:7px}.step p{font-size:13px;margin:0;color:#514873}.gallery-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:16px}.gallery{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;margin-bottom:70px}.shot{min-height:210px;border:2px dashed #9b88df;border-radius:18px;background:linear-gradient(135deg,#ffffffaa,#d9d0ff);display:grid;place-items:center;text-align:center;padding:18px;color:#6b5aa6;font-weight:800}.shot:first-child{min-height:300px}.shot img{width:100%;height:100%;max-height:360px;object-fit:contain}.note{font-size:13px;color:#6b5aa6}.footer{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:24px 0 40px;border-top:1px solid #ffffff}.footer strong{font:700 12px Michroma,sans-serif}@media(max-width:760px){.hero,.layout{grid-template-columns:1fr}.hero{padding-top:12px}.cover,.cover img{min-height:230px}.process{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.shot:first-child{min-height:220px}.topbar{padding:18px 0}.footer{align-items:flex-start;flex-direction:column}}
+
+/* =========================================================
+   LAYOUT BENTO (hanya aktif pada <body class="bento">)
+   Default: mode scroll, satu kolom (mobile, tablet, layar pendek)
+   ========================================================= */
+.bento .b-app{width:min(760px,100% - 32px);margin:auto;display:flex;flex-direction:column;gap:16px;padding:16px 0 24px}
+.bento .b-top,.bento .b-foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.bento .b-top .back,.bento .b-foot .back{font-size:13px;padding:5px 14px}
+.bento .b-foot{border-top:1px solid #fff;padding-top:10px}
+.bento .b-foot strong{font:700 11px Michroma,sans-serif}
+.bento .b-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.bento .b-info{display:flex;flex-direction:column;gap:10px;min-width:0}
+.bento h1{font:900 clamp(1.6rem,4.6vh,2.6rem)/1.15 Unbounded,sans-serif;letter-spacing:-.04em;margin:0 0 4px}
+.bento .b-lead{margin:0;font-size:14px;line-height:1.45}
+.bento .panel{padding:12px 16px;border-radius:16px}
+.bento .panel h2{font-size:12px;margin:0 0 5px}
+.bento .panel p{font-size:13px;line-height:1.45}
+.bento .panel p+p{margin-top:6px}
+
+.bento .b-aksi{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.bento .b-btn{display:inline-flex;align-items:center;gap:7px;padding:6px 16px;border-radius:99px;font-size:13px;font-weight:800;background:#ffffffa8;border:2px solid #5b3fc4;color:#3d2799;transition:.2s}
+.bento .b-btn.utama{background:#5b3fc4;color:#fff;box-shadow:0 6px 16px #5b3fc455}
+.bento .b-btn:hover{transform:translateY(-2px);background:#3d2799;border-color:#3d2799;color:#fff}
+.bento .b-label{font:10px Michroma,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#5c4ba4;margin-left:4px}
+
+.bento .b-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.bento .tools{gap:5px}
+.bento .tag{padding:1px 9px;font-size:11px}
+
+.bento .b-proses ul{display:flex;align-items:center;justify-content:space-between;gap:8px;list-style:none;margin:0;padding:0}
+.bento .b-proses li{display:flex;flex-direction:column;min-width:0;line-height:1.3}
+.bento .b-proses li.b-panah{flex:none;color:#7655d9;font-size:16px}
+.bento .b-proses strong{font-size:12px}
+.bento .b-proses small{font-size:11px;color:#514873}
+
+/* ikon panah: digambar, jadi selalu pas di tengah apa pun font-nya */
+.bento .ikon{display:block;flex:none;width:1em;height:1em;background:currentColor;-webkit-mask:var(--bentuk) center/contain no-repeat;mask:var(--bentuk) center/contain no-repeat}
+.bento .ikon.kiri{--bentuk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13.5 8h-11M7 3.5 2.5 8 7 12.5'/%3E%3C/svg%3E")}
+.bento .ikon.kanan{--bentuk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 8h11M9 3.5 13.5 8 9 12.5'/%3E%3C/svg%3E")}
+.bento .ikon.luar{--bentuk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 11.5l7-7M5.5 4.5h6v6'/%3E%3C/svg%3E")}
+.bento .back{gap:8px;line-height:1.4}
+/* satu gambar saja: baris thumbnail disembunyikan */
+.bento .b-thumbs:has(button:only-child){display:none}
+
+/* visual stage + thumbnail */
+.bento .b-visual{display:flex;flex-direction:column;gap:10px;min-width:0;min-height:0}
+.bento .b-stage{position:relative;display:block;width:100%;height:clamp(280px,70vw,520px);padding:0;font:inherit;color:inherit;cursor:zoom-in;border:3px solid #fff;border-radius:22px;background:#ffffff80;box-shadow:0 0 0 2px #9278e8,0 10px 28px #51418b2e;overflow:hidden}
+.bento .b-stage img{position:absolute;top:10px;left:10px;width:calc(100% - 20px);height:calc(100% - 44px);object-fit:contain;transition:opacity .2s}
+.bento .b-stage img.pudar{opacity:0}
+.bento .b-kosong{display:none;position:absolute;inset:0;place-content:center;font:700 1.6rem Unbounded,sans-serif;color:#6b5aa6}
+.bento .b-stage.gagal img{visibility:hidden}
+.bento .b-stage.gagal .b-kosong{display:grid}
+.bento .b-petunjuk{position:absolute;right:12px;bottom:8px;padding:1px 10px;border-radius:99px;background:#ffffffc9;font-size:11px;font-weight:700;color:#5c4ba4}
+.bento .b-thumbs{display:flex;justify-content:center;gap:10px}
+.bento .b-thumbs button{width:clamp(72px,11vh,116px);height:clamp(52px,8vh,76px);padding:3px;cursor:pointer;border:2px solid #fff;border-radius:12px;background:#ffffffa8;opacity:.7;transition:.2s}
+.bento .b-thumbs button:hover{opacity:1;transform:translateY(-2px)}
+.bento .b-thumbs button[aria-pressed="true"]{opacity:1;border-color:#5b3fc4;box-shadow:0 0 0 2px #5b3fc4}
+.bento .b-thumbs img{display:block;width:100%;height:100%;object-fit:contain}
+.bento :focus-visible{outline:3px solid #e95ac5;outline-offset:3px}
+
+/* lightbox */
+.b-lightbox{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:48px 16px 16px;border:0;background:#1b1248e6;cursor:zoom-out}
+.b-lightbox::backdrop{background:transparent}
+.b-lightbox img{width:100%;height:100%;object-fit:contain}
+.b-lightbox button{position:absolute;top:10px;right:14px;width:32px;height:32px;border:0;border-radius:50%;background:#fff;color:#1b1248;cursor:pointer}
+
+@media(max-width:480px){
+  .bento .b-duo{grid-template-columns:1fr}
+  .bento .b-proses ul{flex-direction:column;align-items:flex-start;gap:4px}
+  .bento .b-proses li.b-panah .ikon{rotate:90deg}
+}
+
+/* ===== DESKTOP: satu layar tanpa scroll ===== */
+@media(min-width:1024px) and (min-height:680px){
+  body.bento{height:100vh;height:100dvh;min-height:0;overflow:hidden}
+  .bento .b-app{width:min(1320px,100% - 48px);height:100vh;height:100dvh;overflow:hidden;gap:12px;padding:12px 0 10px}
+  .bento .b-grid{flex:1;min-height:0;grid-template-columns:minmax(0,44fr) minmax(0,56fr);grid-template-rows:minmax(0,1fr)}
+  /* overflow:auto = pengaman bila teks proyek lain lebih panjang */
+  .bento .b-info{min-height:0;overflow:auto;padding:3px;justify-content:safe center;gap:clamp(8px,1.4vh,16px)}
+  .bento .b-info>*{flex-shrink:0}
+  .bento .b-visual{padding:3px}
+  .bento .b-stage{flex:1;height:auto;min-height:0}
+}
+@media(prefers-reduced-motion:reduce){.bento *{transition:none!important}}
+@media(min-width:1024px) and (max-width:1200px) and (min-height:680px){
+  .bento .panel{padding:9px 13px}
+  .bento .b-info{gap:8px}
+}
+.bento .b-duo.satu{grid-template-columns:1fr}
+/* desktop sempit: sedikit dirapatkan agar teks panjang tetap muat */
+@media(min-width:1024px) and (max-width:1200px) and (min-height:680px){
+  .bento .b-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .bento h1{font-size:1.45rem}
+  .bento .b-lead,.bento .panel p{font-size:12px;line-height:1.38}
+  .bento .panel{padding:7px 12px}
+  .bento .panel h2{font-size:11px;margin-bottom:3px}
+  .bento .panel p+p{margin-top:4px}
+  .bento .b-info{gap:7px}
+  .bento .b-proses strong{font-size:11px}
+  .bento .b-proses small{font-size:10px}
+}

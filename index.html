@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portofolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;900&family=Michroma&family=VT323&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="box" aria-hidden="true"><span></span></div>
+<nav id="nav"><i id="alien" aria-hidden="true"></i><a href="#home">Home</a><a href="#about">Tools</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav>
+<section id="home">
+  <i class="blob k1"></i><i class="blob k2"></i><i class="blob k3"></i><div class="stiker" aria-hidden="true"><svg viewBox="0 0 120 120"><path id="o" d="M60 14a46 46 0 1 1-.1 0" fill="none"/><text><textPath href="#o" textLength="285">the future is yours ✦ create it ✦</textPath></text></svg>☺</div><div class="muat" aria-hidden="true">loading future...<i></i></div><div class="grid"></div><div class="star a"></div><div class="star b"></div>
+  <div class="intro">
+    <div class="foto" data-label="manusia 0.99"><img src="gambar/Foto.png" alt="Foto diri" onerror="this.remove()"></div>
+    <div class="teks"><p class="hai">Hai, aku</p><h1 id="nama" data-label="pemilik dunia ini"></h1><h3 id="nama2"></h3><p id="bio"></p><p id="kredensial"></p><div class="aksi"><a class="btn" href="cv.pdf" target="_blank">Lihat CV</a><a class="btn" href="#portfolio">Lihat proyek</a></div></div>
+  </div>
+</section>
+<section id="about">
+  <h2>Tools</h2>
+  <ul id="tools"></ul>
+  <small class="kredit">Ikon oleh <a href="https://icons8.com" target="_blank">Icons8</a></small>
+  <div id="folders"></div>
+</section>
+<section id="portfolio">
+  <h2>Portofolio</h2>
+  <nav id="tabs" aria-label="Bagian portofolio"></nav>
+  <div id="proyek" class="sub">
+    <div id="acc"></div>
+    <div id="titik" aria-hidden="true"></div>
+  </div>
+  <div id="sertifikasi" class="sub">
+    <h3>Sertifikasi</h3>
+    <div id="daftar-sertifikat"></div>
+  </div>
+  <div id="publikasi" class="sub">
+    <h3>Publikasi</h3>
+    <div id="daftar-publikasi"></div>
+  </div>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="lini">
+    <form class="panel" id="form"><input name="n" placeholder="Nama kamu" required><input name="e" type="email" placeholder="Email kamu" required><textarea name="p" rows="5" placeholder="Pesan kamu" required></textarea><button>Buka email untuk kirim</button></form>
+    <div class="panel"><h3>Temukan aku</h3><div id="links"></div></div>
+  </div>
+</section>
+<script src="data.js"></script><script src="script.js"></script>
+</body>
+</html>

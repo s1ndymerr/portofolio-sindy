@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Analisis integrasi CBAM pada MobileNetV4 untuk klasifikasi penyakit Mpox berdasarkan citra kulit.">
+  <title>Monkeypox Image Classification · Portfolio Sindy</title>
+  <link rel="stylesheet" href="project.css">
+</head>
+<body class="bento">
+<main class="b-app">
+
+  <header class="b-top">
+    <a class="back" href="../index.html#portfolio"><i class="ikon kiri" aria-hidden="true"></i>Kembali ke portofolio</a>
+    <span class="index">PROJECT CASE STUDY · COMPUTER VISION</span>
+  </header>
+
+  <div class="b-grid">
+    <section class="b-info" aria-label="Informasi proyek">
+      <div>
+        <h1>Monkeypox Image Classification</h1>
+        <p class="b-lead">Analisis integrasi CBAM pada MobileNetV4 untuk klasifikasi penyakit Mpox berdasarkan citra kulit.</p>
+      </div>
+
+      <div class="b-aksi">
+        <span class="b-label">Deep Learning · Image Classification</span>
+      </div>
+
+      <div class="panel">
+        <h2>Overview &amp; Problem</h2>
+        <p>Penelitian ini mengevaluasi integrasi Convolutional Block Attention Module (CBAM) pada MobileNetV4-Conv-Small untuk klasifikasi enam kelas citra kulit dalam dataset MSLD v2.0.</p>
+        <p>Kemiripan karakteristik visual antarpenyakit menjadi tantangan dalam klasifikasi citra kulit. Penelitian ini menguji apakah mekanisme attention dapat meningkatkan performa model.</p>
+      </div>
+
+      <div class="b-duo">
+        <div class="panel">
+          <h2>My contribution</h2>
+          <p>Penelitian dan implementasi model dilakukan secara mandiri.</p>
+        </div>
+        <div class="panel">
+          <h2>Tools &amp; technologies</h2>
+          <div class="tools"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Timm</span><span class="tag">MobileNetV4</span><span class="tag">CBAM</span><span class="tag">5-Fold Cross Validation</span></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Highlight hasil</h2>
+        <p>Model MobileNetV4-CBAM pada Stage 3 memperoleh rata-rata accuracy 81,52% dan F1-score 81,91% pada 5-fold cross-validation.</p>
+      </div>
+
+      <div class="panel b-proses">
+        <h2>Process &amp; methodology</h2>
+        <ul>
+          <li title="Menyiapkan dataset, preprocessing, dan skema 5-fold cross-validation."><strong>Persiapan data</strong><small>Preprocessing &amp; 5-fold</small></li>
+          <li class="b-panah" aria-hidden="true"><i class="ikon kanan"></i></li>
+          <li title="Membangun baseline MobileNetV4 dan mengintegrasikan CBAM pada beberapa stage."><strong>Eksperimen model</strong><small>Baseline &amp; CBAM</small></li>
+          <li class="b-panah" aria-hidden="true"><i class="ikon kanan"></i></li>
+          <li title="Membandingkan model menggunakan accuracy, F1-score, sensitivity, specificity, dan AUC."><strong>Evaluasi</strong><small>Perbandingan metrik</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="b-visual" aria-label="Dokumentasi visual">
+      <button type="button" class="b-stage" aria-label="Perbesar gambar">
+        <img id="b-utama" src="../gambar/skripsi.png" alt="Dokumentasi penelitian computer vision" onerror="this.onerror=null;this.src='../skripsi.png'">
+        <span class="b-kosong">Monkeypox Image Classification</span>
+        <span class="b-petunjuk">Klik gambar untuk perbesar</span>
+      </button>
+      <div class="b-thumbs">
+        <button type="button" aria-pressed="true"><img src="../gambar/skripsi.png" alt="Dokumentasi penelitian computer vision" onerror="this.onerror=null;this.src='../skripsi.png'"></button>
+        <!-- Punya gambar dokumentasi? Ganti nama filenya lalu hapus tanda komentar:
+        <button type="button" aria-pressed="false"><img src="../gambar/skripsi-1.png" alt="Arsitektur model dan integrasi CBAM"></button>
+        <button type="button" aria-pressed="false"><img src="../gambar/skripsi-2.png" alt="Confusion matrix atau hasil evaluasi"></button>
+        -->
+      </div>
+    </section>
+  </div>
+
+  <footer class="b-foot">
+    <strong>SINDY MERDIRIYANI · PORTFOLIO</strong>
+    <a class="back" href="../index.html#portfolio"><i class="ikon kiri" aria-hidden="true"></i>Explore other projects</a>
+  </footer>
+</main>
+
+<dialog class="b-lightbox" aria-label="Gambar diperbesar">
+  <button type="button" aria-label="Tutup">✕</button>
+  <img alt="">
+</dialog>
+
+<script src="project.js"></script>
+</body>
+</html>
