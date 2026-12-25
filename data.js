@@ -43,19 +43,19 @@ const DATA = {
       {
         nama: "IT Project Manager", penerbit: "BNSP", tahun: "2025",
         ringkas: "Validasi manajemen proyek dari inisiasi hingga penutupan sesuai standar SKKNI.",
-        gambar: "Sertifikasi/BNSP.jpg", link: "#"
+        gambar: "Sertifikasi/BNSP.jpg", link: "Sertifikasi/ICT Project Manager.jpeg"
       },
 
       {
         nama: "Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)", penerbit: "Microsoft", tahun: "2024",
         ringkas: "Menunjukkan kompetensi dalam mengelola lembar kerja, menggunakan formula, serta mengolah data dengan Microsoft Excel.",
-        gambar: "Sertifikasi/mos.png", link: "#"
+        gambar: "Sertifikasi/mos.png", link: "Sertifikasi/MOS 365 Score Report.pdf"
       },
 
       {
         nama: "Magang dan Studi Independen Bersertifikat (MSIB) Angkatan 6", penerbit: "Celerates – PT Mitra Talenta Grup", tahun: "2024",
         ringkas: "Menyelesaikan program AI4IMPACT – Basic Artificial Intelligence dengan cakupan pembelajaran Digital Creative, Data, Cybersecurity, dan Artificial Intelligence.",
-        gambar: "Sertifikasi/MSIB.png", link: "#"
+        gambar: "Sertifikasi/MSIB.png", link: "Sertifikasi/Basic AI Celerates MSIB 2024.pdf"
       }
     ],
     Publikasi: [
