@@ -140,7 +140,7 @@ pantau();
 $("#form").onsubmit = e => {
   e.preventDefault();
   const f = new FormData(e.target);
-  location.href = `mailto:${DATA.email}?subject=${encodeURIComponent("Pesan dari " + f.get("n"))}&body=${encodeURIComponent(f.get("p") + "\n\n" + f.get("e"))}`;
+  window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(DATA.email)}&su=${encodeURIComponent("Pesan dari " + f.get("n"))}&body=${encodeURIComponent(f.get("p") + "\n\n" + f.get("e"))}`, "_blank");
 };
 
 // maskot pindah ke menu aktif + paralaks matahari
